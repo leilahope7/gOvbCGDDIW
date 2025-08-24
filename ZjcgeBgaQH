@@ -1,0 +1,13 @@
+```python
+import random
+
+ingredients = ["tomato", "lettuce", "cheese", "onion", "pickles"]
+sandwich = []
+
+for i in range(3):
+    sandwich.append(random.choice(ingredients))
+
+print("Your random sandwich ingredients are: ")
+for ingredient in sandwich:
+    print(ingredient)
+```
